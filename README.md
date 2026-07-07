@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Lakshmi Priya 👋
 
-<!--
-**Lakshmipriya1911/Lakshmipriya1911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer (fresh grad) building production-style AI systems — from LLM/RAG pipelines to computer vision models with published research.
 
-Here are some ideas to get you started:
+🎓 MS Computer Science, University of Cincinnati (GPA 3.75) — graduating 2026
+📄 Published research: [Deep Learning Based Real-Time Pothole and Speed Bump/Hump Detection](https://doi.org/10.1063/5.0261983), AIP Conference Proceedings, 2025
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 What I'm building
+
+- **[rag-chatbot](https://github.com/Lakshmipriya1911/rag-chatbot)** — Retrieval-augmented generation chatbot built from first principles: document chunking, a pluggable retriever (TF-IDF offline / OpenAI embeddings for semantic search), and Claude-based grounded answer generation. Fully tested (7 passing unit tests).
+- **[etl-pipeline](https://github.com/Lakshmipriya1911/etl-pipeline)** — Data pipeline with pluggable engines: pandas or Apache Spark (PySpark) for transformation, SQLite or Snowflake for loading. Validated end-to-end with a 9-test suite.
+
+### 🧰 Technical toolbox
+
+**GenAI / LLM:** LLM Integration (Claude & OpenAI APIs), RAG, Prompt Engineering, Vector Embeddings & Semantic Search
+**AI / ML:** TensorFlow, Deep Learning, Computer Vision (YOLO), NLP, Model Evaluation
+**Data Engineering:** Apache Spark (PySpark), Snowflake, ETL Design, Pandas
+**Backend:** FastAPI, PostgreSQL, REST APIs, Celery
+**Cloud & Tools:** AWS, Azure, Git, Power BI
+
+### 📫 Reach me
+
+- Email: lakshmipriyareddy3@gmail.com
+
+---
+*Every project here includes a README that's upfront about what's tested and what isn't — I'd rather show real, verified work than an inflated list of buzzwords.*
