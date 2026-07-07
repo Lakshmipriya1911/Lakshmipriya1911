@@ -11,6 +11,7 @@ AI Engineer (fresh grad) building production-style AI systems — from LLM/RAG p
 
 - **[rag-chatbot](https://github.com/Lakshmipriya1911/rag-chatbot)** — Retrieval-augmented generation chatbot built from first principles: document chunking, a pluggable retriever (TF-IDF offline / OpenAI embeddings for semantic search), and Claude-based grounded answer generation. Fully tested (7 passing unit tests).
 - **[etl-pipeline](https://github.com/Lakshmipriya1911/etl-pipeline)** — Data pipeline with pluggable engines: pandas or Apache Spark (PySpark) for transformation, SQLite or Snowflake for loading. Validated end-to-end with a 9-test suite.
+- **[cv-pothole-demo](https://github.com/Lakshmipriya1911/cv-pothole-demo)** — Live pothole & speed bump detection: a web app and video CLI with pluggable detectors (classical OpenCV / YOLO), built as a runnable companion to my published research. 11 passing tests.
 
 ### 🧰 Technical toolbox
 
